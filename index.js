@@ -212,7 +212,10 @@ async function readManifest(apk) {
     packageName: attribute(pkg, 'name'),
     versionCode: attribute(pkg, 'versionCode'),
     versionName: attribute(pkg, 'versionName'),
-    launchableActivity: attribute(activity, 'name')
+    launchableActivity: attribute(activity, 'name'),
+    permissions: lines
+      .filter((line) => line.startsWith('uses-permission:'))
+      .map((line) => attribute(line, 'name'))
   }
 }
 

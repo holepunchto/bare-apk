@@ -25,7 +25,8 @@ test('create APK', async (t) => {
     packageName: 'to.holepunch.test',
     versionCode: '1002003',
     versionName: '1.2.3',
-    launchableActivity: 'to.holepunch.test.Activity'
+    launchableActivity: 'to.holepunch.test.Activity',
+    permissions: ['android.permission.INTERNET']
   })
 
   t.alike(
