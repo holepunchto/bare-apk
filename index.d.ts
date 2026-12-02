@@ -64,6 +64,8 @@ declare function readManifest(apk: string): Promise<{
   versionCode: string | null
   versionName: string | null
   launchableActivity: string | null
+  /** The permissions the APK requests. */
+  permissions: string[]
 }>
 
 declare const constants: {
